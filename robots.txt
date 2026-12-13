@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://akinboteay95-dot.github.io/sitemap.xml
